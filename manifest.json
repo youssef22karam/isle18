@@ -1,0 +1,11 @@
+{
+  "format": "openssl enc -aes-256-cbc -salt -pbkdf2 -iter 600000, base64 split",
+  "original_file": "refine-isle17-game-features.zip",
+  "original_bytes": 8636771,
+  "original_sha256": "ba4d31471e06fa121fd44e88e10b3bc5f226ff4be581e1eaa90212d12f75faae",
+  "encrypted_bytes": 8636800,
+  "encrypted_sha256": "3e499b37e002901ab821f2898e1874f19507e6fe2510bbf15c28f74dfc977cbd",
+  "part_count": 405,
+  "part_max_bytes": 28500,
+  "decrypt": "cat part*.txt | base64 -d > project.zip.enc && openssl enc -d -aes-256-cbc -pbkdf2 -iter 600000 -in project.zip.enc -out project.zip -pass pass:[PASSWORD]"
+}
